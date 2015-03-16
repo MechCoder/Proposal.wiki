@@ -17,38 +17,38 @@ I continued contributing to scikit-learn as part of my bachelor’s thesis. My c
 
 ## Contributions to Spark
 I have contributed a number of pull requests to Spark and MLlib.
-Merged:
+
+### Merged:
 1. Validate K in SVD
 2. Sparse Vector - indexing
-Subsampling in Random Forests
-Remove bins for unordered features in DT
-Sparse input support - Gaussian Mixture
-Doc fix in Naive Bayes
-Python example - Naive Bayes 
-runWithValidation to allow validation while training
-Add evaluateEachIteration to extract learning curve.
+3. Subsampling in Random Forests
+4. Remove bins for unordered features in DT
+5. Sparse input support - Gaussian Mixture
+6. Doc fix in Naive Bayes
+7. Python example - Naive Bayes 
+8. runWithValidation to allow validation while training
+9. Add evaluateEachIteration to extract learning curve.
 
-Unmerged
-Distributed SVD initialization in Gaussian Mixture
-Change VectorUDT to object
+### Unmerged
+1. Distributed SVD initialization in Gaussian Mixture
+2. Change VectorUDT to object
 
-
-Abstract:
+# Abstract:
 MLlib has a Python API, which has a few important features missing when compared to the Scala backend. My project involves addition of these features, fixing related issues and improvement of the Scala backend as well
 
 The more important of these features include
 
-Support save / load across all models.
-Support for metrics
-Support for streaming ML algorithms.
-Support for distributed linear algebra
-Simplifying API using DataFrames.
+1. Support save / load across all models.
+2. Support for metrics
+3. Support for streaming ML algorithms.
+4. Support for distributed linear algebra
+5. Simplifying API using DataFrames.
 
 
-Implementation details
+# Implementation details
 Note that the specific implementation details cannot be discussed without actually fixing the issues, hence a very generic theme has been provided. My previous experience in Spark would help me to fix on the issues on the fly, without focussing on the many nitty-gritties right now.
 
-Support save / load across all models
+## Support save / load across all models
 The groundwork of this has already been down by Joseph. K Bradley, by which the metadata is stored in JSON format and the data is stored in Parquet file format. An example for how this is to be done is the Gaussian Mixture Model (https://github.com/apache/spark/pull/4986) . By the end of the summer, all the models (both in Scala and Python) should have a save / load interface implemented.
 
 The models that lack the save / load interface in Scala are described in.
