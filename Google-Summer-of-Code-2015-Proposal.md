@@ -85,7 +85,7 @@ This timeline is highly tentative, given the importance of issues related to the
 Work on as many issues as possible to increase familiarity with the Spark codebase
 
 **Community Bonding Period**:
-Try to get all open Pull Requests merged with the help of the Spark Community.
+Since I am already have fixed a number of issues, this time can be used to increase familiarity and try to get all open Pull Requests merged with the help of the Spark Community.
 
 **Week 1, 2, 3 (25 May - 15 June)** :
 1. Implement save / load across pending scala models.
