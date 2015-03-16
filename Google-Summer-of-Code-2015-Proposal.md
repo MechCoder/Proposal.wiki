@@ -79,7 +79,7 @@ There have been a number of issues as described by Joseph. K. Bradley over here,
 
 
 # Timeline
-This timeline is highly tentative, given the importance of issues related to the project, but as mentioned there are a number of issues that can fill in.
+This timeline is highly tentative, given the importance of issues related to the project, but as mentioned there are a number of issues that can fill in. I have no other commitments and working for Spark will be my major priority during this 12 week period
 
 **PreGSoC**
 Work on as many issues as possible to increase familiarity with the Spark codebase
