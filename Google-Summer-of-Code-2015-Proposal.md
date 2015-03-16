@@ -13,7 +13,8 @@ I am Manoj, a senior undergraduate in Mechanical Engineering from Birla Institut
 
 * Improving the differential equation solver in SymPy as part of Google Summer of Code 2013 (https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)
 * Improving the linear models in scikit-learn as part of Google Summer of Code 2014 (https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2014-Application%3A-Improved-Linear-Models/)
-I continued contributing to scikit-learn as part of my bachelor’s thesis. My commits can be seen here (https://github.com/scikit-learn/scikit-learn/commits?author=MechCoder) . As my projects demonstrate, I am comfortable with Python, Scala (ever since I started working with Spark) , Java and C++ . I can pick up any other language quickly, if the need arises. This project would be my first major one involving distributed computing and Apache.
+
+I continued contributing to scikit-learn as part of my bachelor’s thesis. My commits can be seen here (https://github.com/scikit-learn/scikit-learn/commits?author=MechCoder). I have contribute minor patches to joblib, IPython and scipy. As my projects demonstrate, I am comfortable with Python, Scala (ever since I started working with Spark) , Java and C++ . I can pick up any other language quickly, if the need arises. This project would be my first major one involving distributed computing and Apache.
 
 ## Contributions to Spark
 I have contributed a number of pull requests to Spark and MLlib.
@@ -32,6 +33,7 @@ I have contributed a number of pull requests to Spark and MLlib.
 ### Unmerged
 1. Distributed SVD initialization in Gaussian Mixture - https://github.com/apache/spark/pull/4654
 2. Change VectorUDT to object - https://github.com/apache/spark/pull/4099
+3. Implementing MatrixUDT - https://github.com/apache/spark/pull/5048
 
 # Abstract:
 MLlib has a Python API, which has a few important features missing when compared to the Scala backend. My project involves addition of these features, fixing related issues and improvement of the Scala backend as well
@@ -60,11 +62,13 @@ The evaluation metrics have not yet been implemented in the Python API, which sh
 The JIRA issue https://issues.apache.org/jira/browse/SPARK-5694 describes the evaluation metrics which are absent in the MLLib Python API. Work has been started on this by Xiangrui Meng in this Pull Request, https://github.com/apache/spark/pull/4863
 
 ## Distributed linear algebra
-This is related to the issue https://issues.apache.org/jira/browse/SPARK-6100 . The idea is to port the following to the Python API
+This is related to the issue https://issues.apache.org/jira/browse/SPARK-6100 . The idea is to port mllib.linalg.distributed to the Python API
 
 1. BlockMatrix
 2. RowMatrix
 3. CoordinateMatrix
+4. IndexedRowMatrix
+5. DistributedMatrix
 
 ## Support for streaming algorithms
 Progress has been stalled in this JIRA issue 
