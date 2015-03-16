@@ -1,0 +1,99 @@
+**Name**: Manoj Kumar
+**Email** : manojkumarsivaraj334@gmail.com
+**Github** : MechCoder
+**Blog** : http://manojbits.wordpress.com/
+
+
+# Programming Skills
+## General
+I am Manoj, a senior undergraduate in Mechanical Engineering from Birla Institute of Technology and Science, Goa Campus, interested in machine learning and applied mathematics about to graduate. I most likely will be pursuing graduate studies in Data Science at New York University this fall. I have been active in the open source world for around two years right now and it is safe to say that most of my knowledge comes from pull requests and mailing lists. My major contributions to FOSS include
+
+* Improving the differential equation solver in SymPy as part of Google Summer of Code 2013 (https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)
+* Improving the linear models in scikit-learn as part of Google Summer of Code 2014 (https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2014-Application%3A-Improved-Linear-Models/)
+I continued contributing to scikit-learn as part of my bachelor’s thesis. My commits can be seen here (https://github.com/scikit-learn/scikit-learn/commits?author=MechCoder) . As my projects demonstrate, I am comfortable with Python, Scala (ever since I started working with Spark) , Java and C++ . I can pick up any other language quickly, if the need arises.
+
+## Contributions to Spark
+I have contributed a number of pull requests to Spark and MLlib.
+Merged:
+1. Validate K in SVD
+2. Sparse Vector - indexing
+Subsampling in Random Forests
+Remove bins for unordered features in DT
+Sparse input support - Gaussian Mixture
+Doc fix in Naive Bayes
+Python example - Naive Bayes 
+runWithValidation to allow validation while training
+Add evaluateEachIteration to extract learning curve.
+
+Unmerged
+Distributed SVD initialization in Gaussian Mixture
+Change VectorUDT to object
+
+
+Abstract:
+MLlib has a Python API, which has a few important features missing when compared to the Scala backend. My project involves addition of these features, fixing related issues and improvement of the Scala backend as well
+
+The more important of these features include
+
+Support save / load across all models.
+Support for metrics
+Support for streaming ML algorithms.
+Support for distributed linear algebra
+Simplifying API using DataFrames.
+
+
+Implementation details
+Note that the specific implementation details cannot be discussed without actually fixing the issues, hence a very generic theme has been provided. My previous experience in Spark would help me to fix on the issues on the fly, without focussing on the many nitty-gritties right now.
+
+Support save / load across all models
+The groundwork of this has already been down by Joseph. K Bradley, by which the metadata is stored in JSON format and the data is stored in Parquet file format. An example for how this is to be done is the Gaussian Mixture Model (https://github.com/apache/spark/pull/4986) . By the end of the summer, all the models (both in Scala and Python) should have a save / load interface implemented.
+
+The models that lack the save / load interface in Scala are described in.
+https://issues.apache.org/jira/browse/SPARK-4587 . After this has been fixed, the Python API of the corresponding models can be worked on upon in separate Pull Requests (including the models for which the Python API has not been built yet).
+
+Support evaluation metrics
+The evaluation metrics have not yet been implemented in the Python API, which should be a wrapper around Scala’s already implemented metrics.
+
+The JIRA issue https://issues.apache.org/jira/browse/SPARK-5694 describes the evaluation metrics which are absent in the MLLib Python API. Work has been started on this by Xiangrui Meng in this Pull Request, https://github.com/apache/spark/pull/4863
+
+Distributed linear algebra
+This is related to the issue https://issues.apache.org/jira/browse/SPARK-6100 . The idea is to port the following to the Python API
+
+BlockMatrix
+RowMatrix
+CoordinateMatrix
+
+Support for streaming algorithms
+Progress has been stalled in this JIRA issue 
+https://issues.apache.org/jira/browse/SPARK-3258 related to the implementation of the 
+Python bindings of the Streaming + MLLib algorithms, namely
+
+Streaming KMeans
+Streaming Linear Regression.    .         
+
+Fixing other issues
+There have been a number of issues as described by Joseph. K. Bradley over here, https://issues.apache.org/jira/browse/SPARK-6254 which can fill as buffer tasks, in case anyone gets the above mentioned issues fixed before me.
+
+
+Timeline
+This timeline is highly tentative, given the importance of issues related to the project, but as mentioned there are a number of issues that can fill in.
+
+Community Bonding Period: Try to get all open Pull Requests merged with the help of the Spark Community.
+
+Week 1 - 4 (25 May - 22 June) :
+Implement save / load across pending  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
