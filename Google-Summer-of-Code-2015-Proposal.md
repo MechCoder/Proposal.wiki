@@ -81,12 +81,26 @@ There have been a number of issues as described by Joseph. K. Bradley over here,
 # Timeline
 This timeline is highly tentative, given the importance of issues related to the project, but as mentioned there are a number of issues that can fill in.
 
-Community Bonding Period: Try to get all open Pull Requests merged with the help of the Spark Community.
+**Community Bonding Period**: Try to get all open Pull Requests merged with the help of the Spark Community.
 
-Week 1 - 4 (25 May - 22 June) :
-Implement save / load across pending  
+**Week 1, 2, 3 (25 May - 15 June)** :
+1. Implement save / load across pending scala models.
+2. Implement Python API's of the pending models.
 
+**Week 4, 5 (16 June - 29 June)**:
+Implement support for metrics
 
+**Week 6, 7 (30 June - 13 July)** (Midterm evaluation)
+Implement support for distributed linear algebra
+
+**Week 8, 9, 10** (14 July - 3 August)**
+Implement support for streaming algorithms
+
+**Week 11, 12** (4 August - 17th August)
+Work on simplifying Python MLLib API and other buffer issues.
+
+**Week 13** (17th August - 21st August)
+Clean and merge all open Pull Requests (if still open)
 
 
 
