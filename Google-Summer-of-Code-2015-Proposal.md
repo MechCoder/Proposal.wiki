@@ -13,7 +13,7 @@ I am Manoj, a senior undergraduate in Mechanical Engineering from Birla Institut
 
 * Improving the differential equation solver in SymPy as part of Google Summer of Code 2013 (https://github.com/sympy/sympy/wiki/GSoC-2013-Application-Manoj-Kumar:-Improved-ODE-Solver)
 * Improving the linear models in scikit-learn as part of Google Summer of Code 2014 (https://github.com/scikit-learn/scikit-learn/wiki/GSoC-2014-Application%3A-Improved-Linear-Models/)
-I continued contributing to scikit-learn as part of my bachelor’s thesis. My commits can be seen here (https://github.com/scikit-learn/scikit-learn/commits?author=MechCoder) . As my projects demonstrate, I am comfortable with Python, Scala (ever since I started working with Spark) , Java and C++ . I can pick up any other language quickly, if the need arises.
+I continued contributing to scikit-learn as part of my bachelor’s thesis. My commits can be seen here (https://github.com/scikit-learn/scikit-learn/commits?author=MechCoder) . As my projects demonstrate, I am comfortable with Python, Scala (ever since I started working with Spark) , Java and C++ . I can pick up any other language quickly, if the need arises. This project would be my first major one involving distributed computing and Apache.
 
 ## Contributions to Spark
 I have contributed a number of pull requests to Spark and MLlib.
