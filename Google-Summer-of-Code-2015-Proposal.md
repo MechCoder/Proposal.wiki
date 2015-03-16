@@ -1,6 +1,9 @@
 **Name**: Manoj Kumar
+
 **Email** : manojkumarsivaraj334@gmail.com
+
 **Github** : MechCoder
+
 **Blog** : http://manojbits.wordpress.com/
 
 
