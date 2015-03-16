@@ -19,19 +19,19 @@ I continued contributing to scikit-learn as part of my bachelor’s thesis. My c
 I have contributed a number of pull requests to Spark and MLlib.
 
 ### Merged:
-1. Validate K in SVD
-2. Sparse Vector - indexing
-3. Subsampling in Random Forests
-4. Remove bins for unordered features in DT
-5. Sparse input support - Gaussian Mixture
-6. Doc fix in Naive Bayes
-7. Python example - Naive Bayes 
-8. runWithValidation to allow validation while training
-9. Add evaluateEachIteration to extract learning curve.
+1. Validate K in SVD - https://github.com/apache/spark/pull/3945
+2. Sparse Vector - indexing - https://github.com/apache/spark/pull/4025
+3. Subsampling in Random Forests - https://github.com/apache/spark/pull/4073
+4. Remove bins for unordered features in DecisionTrees - https://github.com/apache/spark/pull/4231
+5. Sparse input support - Gaussian Mixture - https://github.com/apache/spark/pull/4459
+6. Doc fix in Naive Bayes - https://github.com/apache/spark/pull/4672
+7. Python example - Naive Bayes - https://github.com/apache/spark/pull/4834
+8. runWithValidation to allow validation while training - https://github.com/apache/spark/pull/4677
+9. Add evaluateEachIteration to extract learning curve. - https://github.com/apache/spark/pull/4906
 
 ### Unmerged
-1. Distributed SVD initialization in Gaussian Mixture
-2. Change VectorUDT to object
+1. Distributed SVD initialization in Gaussian Mixture - https://github.com/apache/spark/pull/4654
+2. Change VectorUDT to object - https://github.com/apache/spark/pull/4099
 
 # Abstract:
 MLlib has a Python API, which has a few important features missing when compared to the Scala backend. My project involves addition of these features, fixing related issues and improvement of the Scala backend as well
@@ -54,31 +54,31 @@ The groundwork of this has already been down by Joseph. K Bradley, by which the 
 The models that lack the save / load interface in Scala are described in.
 https://issues.apache.org/jira/browse/SPARK-4587 . After this has been fixed, the Python API of the corresponding models can be worked on upon in separate Pull Requests (including the models for which the Python API has not been built yet).
 
-Support evaluation metrics
+## Support evaluation metrics
 The evaluation metrics have not yet been implemented in the Python API, which should be a wrapper around Scala’s already implemented metrics.
 
 The JIRA issue https://issues.apache.org/jira/browse/SPARK-5694 describes the evaluation metrics which are absent in the MLLib Python API. Work has been started on this by Xiangrui Meng in this Pull Request, https://github.com/apache/spark/pull/4863
 
-Distributed linear algebra
+## Distributed linear algebra
 This is related to the issue https://issues.apache.org/jira/browse/SPARK-6100 . The idea is to port the following to the Python API
 
-BlockMatrix
-RowMatrix
-CoordinateMatrix
+1. BlockMatrix
+2. RowMatrix
+3. CoordinateMatrix
 
-Support for streaming algorithms
+## Support for streaming algorithms
 Progress has been stalled in this JIRA issue 
 https://issues.apache.org/jira/browse/SPARK-3258 related to the implementation of the 
 Python bindings of the Streaming + MLLib algorithms, namely
 
-Streaming KMeans
-Streaming Linear Regression.    .         
+1. Streaming KMeans
+2. Streaming Linear Regression.    .         
 
-Fixing other issues
+## Fixing other issues
 There have been a number of issues as described by Joseph. K. Bradley over here, https://issues.apache.org/jira/browse/SPARK-6254 which can fill as buffer tasks, in case anyone gets the above mentioned issues fixed before me.
 
 
-Timeline
+# Timeline
 This timeline is highly tentative, given the importance of issues related to the project, but as mentioned there are a number of issues that can fill in.
 
 Community Bonding Period: Try to get all open Pull Requests merged with the help of the Spark Community.
